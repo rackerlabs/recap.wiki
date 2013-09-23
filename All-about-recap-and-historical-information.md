@@ -1,4 +1,4 @@
-recap was started as a script known as rs-sysmon at [Rackspace](http://www.rackspace.com/) circa 2007/8. It was originally authored by Managed-Support System Administrators on the US (Austin, TX)-based B8 Linux team with [Carl Thompson](http://www.linkedin.com/profile/view?id=28387920&locale=en_US&trk=tyah) and [Jacob Walcik](http://www.linkedin.com/pub/jacob-walcik/2b/bb1/6ba) and other then-members of the team as initial developers/contributors.
+recap was started as a script known as rs-sysmon at [Rackspace](http://www.rackspace.com/) circa 2007/8. It was originally authored by Managed-Support System Administrators on the US (Austin, TX)-based M8 Linux team with [Carl Thompson](http://www.linkedin.com/profile/view?id=28387920&locale=en_US&trk=tyah) and [Jacob Walcik](http://www.linkedin.com/pub/jacob-walcik/2b/bb1/6ba) and other then-members of the team as initial developers/contributors.
 
 As of late 2012, the package known as rs-sysmon has been installed on (X (we need a count on this!)) dedicated servers and remained in a local RPM repository accessible only to Rackspace dedicated-servers.
 
