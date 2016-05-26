@@ -18,8 +18,6 @@ We hope that this code:
 
 -will be developed by as many people as possible, and it continues to be developed for many years.  
 
--will be picked up by the [IUS Commnunity](http://iuscommunity.org) team and repackaged as a replacement for previous rs-sysmon packages.
-
 -will be picked up by [EPEL](http://fedoraproject.org/wiki/EPEL) and packaged for distribution as an RPM for RHEL and/or CentOS-based systems.
 
 -will be picked up by other Linux distributions such as Debian-based, Gentoo-based, Pacman-based, Slackware-based, as well as others!
